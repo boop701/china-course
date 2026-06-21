@@ -93,6 +93,25 @@ body {
   margin-bottom: 20px;
 }
 
+.hero__qr {
+  margin: 0 auto 20px;
+  display: inline-block;
+}
+
+.hero__qr img {
+  width: 140px;
+  height: 140px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.hero__qr p {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+  letter-spacing: .03em;
+}
+
 .hero__nav {
   display: flex;
   flex-wrap: wrap;
